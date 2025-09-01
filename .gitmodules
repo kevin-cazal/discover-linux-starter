@@ -1,0 +1,3 @@
+[submodule "v86lab"]
+	path = v86lab
+	url = git@github.com:kevin-cazal/v86lab.git
